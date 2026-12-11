@@ -1,28 +1,46 @@
 #include "NoiseSubsystem.h"
 #include "Kismet/GameplayStatics.h"
 
-int32 UNoiseSubsystem::PlayNoise(FVector Position, float Radius, ENoiseType Type, AActor* Source, float Duration) 
+FNoise UNoiseSubsystem::PlayNoise(FVector Position, float Radius, ENoiseType Type, AActor* Source, float Duration, bool followSource) 
 {
-	Noises.Add(FNoise{ 
-		NextId, 
-		Position, 
+	if (Source != nullptr) 
+	{
+		if (FNoise* found = Noises.FindByPredicate([Source](const FNoise& perNoise){return perNoise.Source == Source;}))
+		{
+			found->bPlaying = true;
+			found->Position = Position;
+			found->ExpireTime = (Duration < 0 || found->ExpireTime - GetWorld()->GetTimeSeconds() < 0)
+				? -1.f : FMath::Max(GetWorld()->GetTimeSeconds() + Duration, found->ExpireTime);
+			found->Radius = Radius;
+			found->bFollowSource = followSource;
+			return *found;
+		}
+	}
+
+	FNoise pNoise = FNoise{
+		NextId++,
+		Position,
 		Radius,
-		Type, 
-		Source, 
+		Type,
+		Source,
 		Duration > 0 ? GetWorld()->GetTimeSeconds() + FMath::Max(Duration, 0.5f) : -1.f,
-		true 
-		});
-	return NextId++;
+		true,
+		followSource
+	};
+	Noises.Add(pNoise);
+	return pNoise;
 }
 
 const TArray<FNoise> UNoiseSubsystem::GetActiveNoises()
 {
 	Noises.RemoveAllSwap([time = GetWorld()->GetTimeSeconds()](const FNoise& perNoise) { return !(perNoise.bPlaying
-		&& (perNoise.ExpireTime > 0 || time < perNoise.ExpireTime)); });
+		&& (perNoise.ExpireTime < 0 || time < perNoise.ExpireTime)); });
 	return Noises;
 }
 
-void UNoiseSubsystem::StopNoise(int32 id) 
+void UNoiseSubsystem::StopNoise(const FNoise& noise) 
 {
-	Noises.FindByPredicate([id](const FNoise& perNoise){ return perNoise.Id == id; }) -> bPlaying = false;
+	if (noise.Id == 1) return;
+	if (FNoise* n = Noises.FindByPredicate([id = noise.Id](const FNoise& perNoise) { return perNoise.Id == id; })) 
+	{ n->bPlaying = false; }
 }

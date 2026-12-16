@@ -19,11 +19,11 @@ void FProjectNeighbor_A2EditorModule::StartupModule()
     for (const FString& FilePath : Files)
     {
         const FString ClassName = FPaths::GetBaseFilename(FilePath); // "BP_Item_C"
-        const FName BrushName(*FString::Printf(TEXT("ClassIcon.%s_C"), *ClassName));
 
+        StyleSet->Set(FName(*FString::Printf(TEXT("ClassIcon.%s"),   *ClassName)), new FSlateImageBrush(FilePath, FVector2D(16, 16)));
+        StyleSet->Set(FName(*FString::Printf(TEXT("ClassIcon.%s_C"), *ClassName)), new FSlateImageBrush(FilePath, FVector2D(16, 16)));
 
-        StyleSet->Set(FName(*FString::Printf(TEXT("ClassThumbnail.%s_C"), *ClassName)), new FSlateImageBrush(FilePath, FVector2D(64, 64)));
-        StyleSet->Set(BrushName, new FSlateImageBrush(FilePath, FVector2D(16, 16)));
+        //StyleSet->Set(FName(*FString::Printf(TEXT("ClassThumbnail.%s_C"), *ClassName)), new FSlateImageBrush(FilePath, FVector2D(64, 64)));
     }
 
     FSlateStyleRegistry::RegisterSlateStyle(*StyleSet);

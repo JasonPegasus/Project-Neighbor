@@ -3,6 +3,30 @@
   "WorkspaceRootPath": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\VisionComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\VisionComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\CheckableSubsystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\CheckableComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\CheckableComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -15,20 +39,16 @@
       "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\NoiseSubsystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\NoiseListener.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\NoiseListener.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|solutionrelative:Source\\ProjectNeighbor_A2\\NoiseListener.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AF7C6A85-6359-4662-B8AD-99163B087D60}|Intermediate\\ProjectFiles\\ProjectNeighbor_A2.vcxproj|H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseSubsystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -59,32 +79,108 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IntelligenceComponent.h",
-              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
-              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
-              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
-              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA1AAAA",
+              "Title": "VisionComponent.h",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.h",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\VisionComponent.h",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.h",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\VisionComponent.h",
+              "ViewState": "AQIAAAkAAAAAAAAAAAArwCcAAABaAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-11T17:20:50.446Z",
+              "WhenOpened": "2026-12-11T18:23:21.133Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "VisionComponent.cpp",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.cpp",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\VisionComponent.cpp",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\VisionComponent.cpp",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\VisionComponent.cpp",
+              "ViewState": "AQIAADoAAAAAAAAAAAAkwFMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T18:23:54.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckableSubsystem.h",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.h",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\CheckableSubsystem.h",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.h",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\CheckableSubsystem.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-14T16:54:15.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckableSubsystem.cpp",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\CheckableSubsystem.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T16:54:16.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckableComponent.h",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.h",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\CheckableComponent.h",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.h",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\CheckableComponent.h",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-12T01:07:49.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CheckableComponent.cpp",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.cpp",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\CheckableComponent.cpp",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\CheckableComponent.cpp",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\CheckableComponent.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T01:07:49.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IntelligenceComponent.h",
+              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
+              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
+              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
+              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-11T17:20:50.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "IntelligenceComponent.cpp",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp",
               "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp",
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\IntelligenceComponent.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAABAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-11T17:20:51.051Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T17:20:51.051Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "SmartPhysicalMaterial.cpp",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.cpp",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.cpp",
@@ -92,12 +188,11 @@
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.cpp",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-03T19:18:09.73Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T19:18:09.73Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "SmartPhysicalMaterial.h",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.h",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.h",
@@ -105,12 +200,11 @@
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\SmartPhysicalMaterial.h",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-03T19:17:45.139Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T19:17:45.139Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "NoiseListener.h",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.h",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\NoiseListener.h",
@@ -118,38 +212,23 @@
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\NoiseListener.h",
               "ViewState": "AQIAAA8AAAAAAAAAAAAAAB0AAAATAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-03T18:15:02.962Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T18:15:02.962Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NoiseListener.cpp",
-              "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.cpp",
-              "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\NoiseListener.cpp",
-              "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseListener.cpp",
-              "RelativeToolTip": "Source\\ProjectNeighbor_A2\\NoiseListener.cpp",
-              "ViewState": "AQIAAC0AAAAAAAAAAAAAAAQAAAAiAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-03T18:15:03.851Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "NoiseSubsystem.h",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseSubsystem.h",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\NoiseSubsystem.h",
               "ToolTip": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseSubsystem.h",
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\NoiseSubsystem.h",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAUwBUAAAAfAAAA",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAUwDMAAAAgAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-02T20:07:25.982Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T20:07:25.982Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "NoiseSubsystem.cpp",
               "DocumentMoniker": "H:\\UnrealEngine\\Projects\\ProjectNeighbor_A2\\Source\\ProjectNeighbor_A2\\NoiseSubsystem.cpp",
               "RelativeDocumentMoniker": "Source\\ProjectNeighbor_A2\\NoiseSubsystem.cpp",
@@ -157,8 +236,7 @@
               "RelativeToolTip": "Source\\ProjectNeighbor_A2\\NoiseSubsystem.cpp",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAABhAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-02T20:07:26.148Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T20:07:26.148Z"
             }
           ]
         }

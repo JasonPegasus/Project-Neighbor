@@ -3,6 +3,7 @@
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
 #include "NoiseListener.h"
+#include "VisionComponent.h"
 #include "IntelligenceComponent.generated.h"
 
 
@@ -18,6 +19,7 @@ protected:
 	virtual void BeginPlay() override;
 
 	UPROPERTY() TWeakObjectPtr<UNoiseListener> listener;
+	UPROPERTY() TWeakObjectPtr<UVisionComponent> vision;
 
 public:	
 	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction) override;

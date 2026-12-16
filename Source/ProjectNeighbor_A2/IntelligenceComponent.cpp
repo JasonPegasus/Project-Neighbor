@@ -1,5 +1,6 @@
 #include "IntelligenceComponent.h"
 #include "NoiseListener.h"
+#include "VisionComponent.h"
 
 UIntelligenceComponent::UIntelligenceComponent()
 {
@@ -12,6 +13,7 @@ void UIntelligenceComponent::BeginPlay()
 {
 	Super::BeginPlay();
 	listener = GetOwner()->FindComponentByClass<UNoiseListener>();
+	vision = GetOwner()->FindComponentByClass<UVisionComponent>();
 }
 
 
@@ -20,4 +22,3 @@ void UIntelligenceComponent::TickComponent(float DeltaTime, ELevelTick TickType,
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 	
 }
-

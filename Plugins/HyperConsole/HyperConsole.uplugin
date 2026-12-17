@@ -16,6 +16,11 @@
 	"Installed": false,
 	"Modules": [
 		{
+			"Name": "HyperConsoleRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		},
+		{
 			"Name": "HyperConsole",
 			"Type": "Editor",
 			"LoadingPhase": "Default"

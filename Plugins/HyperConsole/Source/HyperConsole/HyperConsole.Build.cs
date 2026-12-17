@@ -34,6 +34,9 @@ public class HyperConsole : ModuleRules
 		PrivateDependencyModuleNames.AddRange(
 			new string[]
 			{
+				"HyperConsoleRuntime",
+				"ApplicationCore",
+				"EditorStyle",
 				"Projects",
 				"InputCore",
 				"UnrealEd",

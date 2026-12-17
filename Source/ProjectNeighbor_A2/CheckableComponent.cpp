@@ -17,10 +17,7 @@ void UCheckableComponent::BeginPlay()
 	{ Subsystem->CacheComponent(this); }
 }
 
-void UCheckableComponent::EndPlay(const EEndPlayReason::Type EndPlayReason)
-{
-
-}
+void UCheckableComponent::EndPlay(const EEndPlayReason::Type EndPlayReason) { }
 
 void UCheckableComponent::UpdateViewPoints()
 {

@@ -1,12 +1,9 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
-
 #include "HyperConsole.h"
 #include "HyperConsoleStyle.h"
 #include "HyperConsoleCommands.h"
-#include "LevelEditor.h"
+#include "HyperConsoleLog.h"
+#include "SHyperConsole.h"
 #include "Widgets/Docking/SDockTab.h"
-#include "Widgets/Layout/SBox.h"
-#include "Widgets/Text/STextBlock.h"
 #include "ToolMenus.h"
 
 static const FName HyperConsoleTabName("HyperConsole");
@@ -15,10 +12,11 @@ static const FName HyperConsoleTabName("HyperConsole");
 
 void FHyperConsoleModule::StartupModule()
 {
-	// This code will execute after your module is loaded into memory; the exact timing is specified in the .uplugin file per-module
-	
 	FHyperConsoleStyle::Initialize();
 	FHyperConsoleStyle::ReloadTextures();
+
+	ConsoleLog = MakeShared<FHyperConsoleLog>();
+	ConsoleLog->Initialize();
 
 	FHyperConsoleCommands::Register();
 	
@@ -38,8 +36,11 @@ void FHyperConsoleModule::StartupModule()
 
 void FHyperConsoleModule::ShutdownModule()
 {
-	// This function may be called during shutdown to clean up your module.  For modules that support dynamic reloading,
-	// we call this function before unloading the module.
+	if (ConsoleLog.IsValid())
+	{
+		ConsoleLog->Shutdown();
+		ConsoleLog.Reset();
+	}
 
 	UToolMenus::UnRegisterStartupCallback(this);
 
@@ -54,23 +55,10 @@ void FHyperConsoleModule::ShutdownModule()
 
 TSharedRef<SDockTab> FHyperConsoleModule::OnSpawnPluginTab(const FSpawnTabArgs& SpawnTabArgs)
 {
-	FText WidgetText = FText::Format(
-		LOCTEXT("WindowWidgetText", "Add code to {0} in {1} to override this window's contents"),
-		FText::FromString(TEXT("FHyperConsoleModule::OnSpawnPluginTab")),
-		FText::FromString(TEXT("HyperConsole.cpp"))
-		);
-
 	return SNew(SDockTab)
 		.TabRole(ETabRole::NomadTab)
 		[
-			// Put your tab content here!
-			SNew(SVerticalBox)
-			+ SVerticalBox::Slot()[
-				SNew(SBox).HAlign(HAlign_Center).VAlign(VAlign_Top)
-				[
-					SNew(STextBlock).Text(WidgetText)
-				]
-			]
+			SNew(SHyperConsole).Log(ConsoleLog)
 		];
 }
 
@@ -81,7 +69,6 @@ void FHyperConsoleModule::PluginButtonClicked()
 
 void FHyperConsoleModule::RegisterMenus()
 {
-	// Owner will be used for cleanup in call to UToolMenus::UnregisterOwner
 	FToolMenuOwnerScoped OwnerScoped(this);
 
 	{

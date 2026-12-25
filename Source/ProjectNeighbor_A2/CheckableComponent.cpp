@@ -17,7 +17,12 @@ void UCheckableComponent::BeginPlay()
 	{ Subsystem->CacheComponent(this); }
 }
 
-void UCheckableComponent::EndPlay(const EEndPlayReason::Type EndPlayReason) { }
+void UCheckableComponent::EndPlay(const EEndPlayReason::Type EndPlayReason) 
+{
+	if (UWorld* world = GetWorld())
+	if (UCheckableSubsystem* Subsystem = world->GetSubsystem<UCheckableSubsystem>())
+	Subsystem->UnCacheComponent(this);
+}
 
 void UCheckableComponent::UpdateViewPoints()
 {
@@ -31,7 +36,7 @@ TArray<FVector> UCheckableComponent::GetAllViewPointLocations()
 	TArray<FVector> temp;
 	temp.Reserve(viewPoints.Num() + (alwaysUsePivotVP ? 1 : 0));
 
-	if (alwaysUsePivotVP) { temp.Add(GetOwner()->GetActorLocation()); }
+	if (alwaysUsePivotVP || viewPoints.Num() <= 0) { temp.Add(GetOwner()->GetActorLocation()); }
 	for (UViewPointComponent* vp : viewPoints)
 	{
 		if (vp->pointEnabled)

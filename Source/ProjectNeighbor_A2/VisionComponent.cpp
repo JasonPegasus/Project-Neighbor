@@ -24,16 +24,17 @@ void UVisionComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActo
 	UpdateVision();
 }
 
+
+
 void UVisionComponent::UpdateVision()
 {
+	InViewCheckables.Empty();
 	if (!sys.IsValid()) { return; }
 	TArray<UCheckableComponent*> found = GetAllCheckablesInRange();
-	FilterCheckablesByTrace(found);
-	for (UCheckableComponent* vis : found) 
-	{
-		InViewCheckables.FindOrAdd(vis, 0);
-	}
+	InViewCheckables = FilterCheckablesByPosition(found);
+	FilterCheckablesByTrace(InViewCheckables);
 }
+
 
 TArray<UCheckableComponent*> UVisionComponent::GetAllCheckablesInRange()
 {
@@ -50,10 +51,58 @@ TArray<UCheckableComponent*> UVisionComponent::GetAllCheckablesInRange()
 	return found;
 }
 
-void UVisionComponent::FilterCheckablesByTrace(TArray<UCheckableComponent*>& toFilter)
+TMap<TWeakObjectPtr<UCheckableComponent>, float> UVisionComponent::FilterCheckablesByPosition(TArray<UCheckableComponent*>& toFilter)
 {
-	toFilter.RemoveAllSwap([this](UCheckableComponent* comp) { return (!comp->Visible || !IsCheckableTraceVisible(comp)); });
+	TMap<TWeakObjectPtr<UCheckableComponent>, float> map;
+	map.Reserve(toFilter.Num());
+	for (UCheckableComponent* comp : toFilter) 
+	{
+		if (!IsValid(comp) || !comp->Visible) { continue; }
+		float anglePerc = GetCheckableAnglePercentage(comp);
+		if(anglePerc <= 0) { continue; }
+		map.Add(comp, anglePerc);
+	}
+	return map;
 }
+
+float UVisionComponent::GetCheckableAnglePercentage(UCheckableComponent* Comp)
+{
+	const float halfFOV = FOV * 0.5f;
+	if (!IsValid(Comp) || halfFOV <= 0.f) { return 0.f; }
+
+	const float angle = FMath::RadiansToDegrees(FMath::Acos(GetCheckableDegreeAngle(Comp)));
+	return FMath::Clamp(1.f - angle / halfFOV, 0.f, 1.f);
+}
+
+float UVisionComponent::GetCheckableDegreeAngle(UCheckableComponent* Comp)
+{
+	if (!IsValid(Comp)) { return -1.f; }
+
+	const FVector Origin = GetComponentLocation();
+	const FVector Forward = GetForwardVector();    
+	float MaxDot = -1.f;
+
+	for (const FVector& Pos : Comp->GetAllViewPointLocations())
+	{
+		MaxDot = FMath::Max(MaxDot, FVector::DotProduct(Forward, (Pos - Origin).GetSafeNormal()));
+	}
+	return FMath::Min(MaxDot, 1.f);    
+}
+
+void UVisionComponent::FilterCheckablesByTrace(TMap<TWeakObjectPtr<UCheckableComponent>, float>& toFilter)
+{
+	for (auto It = toFilter.CreateIterator(); It; ++It)
+	{
+		UCheckableComponent* Comp = It.Key().Get();     
+		if (!Comp || !Comp->Visible || !IsCheckableTraceVisible(Comp))
+		{
+			It.RemoveCurrent();
+		}
+	}
+}
+
+
+
 
 bool UVisionComponent::IsCheckableTraceVisible(UCheckableComponent* Comp)
 {
@@ -63,11 +112,11 @@ bool UVisionComponent::IsCheckableTraceVisible(UCheckableComponent* Comp)
 
 	for (FVector pos : Comp->GetAllViewPointLocations()) 
 	{
-		if (GetWorld()->LineTraceTestByChannel(GetComponentLocation(), pos, ECC_GameTraceChannel4, params))
-		{ return false; }
+		if (!GetWorld()->LineTraceTestByChannel(GetComponentLocation(), pos, ECC_GameTraceChannel4, params))
+		{ return true; }
 	}
 
-	return true;
+	return false;
 }
 
 const TMap<UCheckableComponent*, float> UVisionComponent::GetInViewCheckables()

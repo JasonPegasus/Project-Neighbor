@@ -12,12 +12,13 @@ void FHyperConsoleLog::Initialize()
 {
 	LoadSettings();
 	PrintHandle = UHyperConsoleLibrary::OnHyperPrint().AddSP(this, &FHyperConsoleLog::HandlePrint);
+	ClearHandle = UHyperConsoleLibrary::OnHyperClear().AddSP(this, &FHyperConsoleLog::Clear);
 	PIEHandle = FEditorDelegates::PreBeginPIE.AddSP(this, &FHyperConsoleLog::HandlePreBeginPIE);
 }
-
 void FHyperConsoleLog::Shutdown()
 {
 	UHyperConsoleLibrary::OnHyperPrint().Remove(PrintHandle);
+	UHyperConsoleLibrary::OnHyperClear().Remove(ClearHandle);
 	FEditorDelegates::PreBeginPIE.Remove(PIEHandle);
 }
 
@@ -55,9 +56,13 @@ void FHyperConsoleLog::HandlePreBeginPIE(bool bIsSimulating)
 	}
 }
 
-void FHyperConsoleLog::Clear()
+void FHyperConsoleLog::Clear(const bool clearFilter, const EHyperPrintType Type)
 {
-	Entries.Empty();
+	if (clearFilter) 
+	{
+		Entries.RemoveAll([Type](const TSharedPtr<FHyperConsoleEntry>& entry){ return entry.IsValid() && entry->Type == Type; });
+	}
+	else { Entries.Empty(); }
 	OnRebuild.Broadcast();
 }
 

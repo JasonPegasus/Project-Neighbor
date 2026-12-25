@@ -24,7 +24,7 @@ public:
 
 	const TArray<FHyperConsoleEntryPtr>& GetEntries() const { return Entries; }
 
-	void Clear();
+	void Clear(const bool clearFilter = false, EHyperPrintType Type = EHyperPrintType::Other);
 
 	bool IsTypeEnabled(EHyperPrintType Type) const { return !DisabledTypes.Contains(static_cast<uint8>(Type)); }
 	void ToggleType(EHyperPrintType Type);
@@ -52,6 +52,7 @@ private:
 	bool bClearOnPlay = true;
 
 	FDelegateHandle PrintHandle;
+	FDelegateHandle ClearHandle;
 	FDelegateHandle PIEHandle;
 
 	static const int32 MaxEntries = 20000;

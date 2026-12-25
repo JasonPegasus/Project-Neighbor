@@ -12,7 +12,7 @@ class PROJECTNEIGHBOR_A2_API UVisionComponent : public USceneComponent
 {
 	GENERATED_BODY()
 
-public:	
+public:
 	UVisionComponent();
 
 protected:
@@ -35,7 +35,13 @@ public:
 
 	UFUNCTION(BlueprintCallable) void UpdateVision();
 	UFUNCTION(BlueprintCallable) TArray<UCheckableComponent*> GetAllCheckablesInRange();
-	UFUNCTION(BlueprintCallable) void FilterCheckablesByTrace(TArray<UCheckableComponent*>& toFilter);
+
+	TMap<TWeakObjectPtr<UCheckableComponent>, float> FilterCheckablesByPosition(TArray<UCheckableComponent*>& toFilter);
+	void FilterCheckablesByTrace(TMap<TWeakObjectPtr<UCheckableComponent>, float>& toFilter);
+
+	UFUNCTION(BlueprintCallable) float GetCheckableAnglePercentage(UCheckableComponent* Comp);
+	UFUNCTION(BlueprintCallable) float GetCheckableDegreeAngle(UCheckableComponent* Comp);
 	UFUNCTION(BlueprintCallable) bool IsCheckableTraceVisible(UCheckableComponent* Comp);
+
 	UFUNCTION(BlueprintCallable) const TMap<UCheckableComponent*, float> GetInViewCheckables();
 };

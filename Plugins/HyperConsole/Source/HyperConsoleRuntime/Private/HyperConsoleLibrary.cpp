@@ -7,12 +7,20 @@ FOnHyperPrint& UHyperConsoleLibrary::OnHyperPrint()
 	return Delegate;
 }
 
+FOnHyperClear& UHyperConsoleLibrary::OnHyperClear()
+{
+	static FOnHyperClear Delegate;
+	return Delegate;
+}
+
+
 void UHyperConsoleLibrary::HyperPrintString(const FString& Text, FLinearColor Color, EHyperPrintType Type)
 {
 #if WITH_EDITOR
 	HyperPrint(FText::FromString(Text), Color, Type);
 #endif
 }
+
 
 void UHyperConsoleLibrary::HyperPrint(const FText& Text, FLinearColor Color, EHyperPrintType Type)
 {
@@ -29,4 +37,9 @@ void UHyperConsoleLibrary::HyperPrint(const FText& Text, FLinearColor Color, EHy
 		});
 	}
 #endif
+}
+
+void UHyperConsoleLibrary::HyperClear(bool clearFilter, EHyperPrintType Type)
+{
+	OnHyperClear().Broadcast(clearFilter, Type);
 }
